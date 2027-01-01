@@ -60,4 +60,7 @@ Follow this exact flow step-by-step before spending a single naira or dollar on 
 
 ---
 
-**Ready to scale your creatives too?** Watch the complete walkthrough & join the **AI Video Creation & Editing Setup**: [samadeyinka.com/ai-video-masterclass](https://samadeyinka.com/ai-video-masterclass) | WhatsApp: `+234 816 164 6027` | Email: `samknowsfunnels@gmail.com` (Alt: `mailsam@samadeyinka.com`)
+**Ready to scale your Meta Ads & digital products too?**
+- Free Meta Ads & Digital Products Mentoring Group: [Join on WhatsApp](https://chat.whatsapp.com/LKfzXs7L75j9twX1snY9VH)
+- Free AI Video Creation & Editing Masterclass: [samadeyinka.com/ai-video-masterclass](https://samadeyinka.com/ai-video-masterclass)
+- WhatsApp: `+234 816 164 6027` | Email: `samknowsfunnels@gmail.com` (Alt: `mailsam@samadeyinka.com`)

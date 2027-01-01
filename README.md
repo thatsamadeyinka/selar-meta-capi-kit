@@ -28,6 +28,7 @@ Copy `SKILL.md` into `.agent/skills/selar-meta-capi-audit/SKILL.md` (or `~/.clau
 
 ## Author & Support
 - Portfolio: [samadeyinka.com/portfolio](https://samadeyinka.com/portfolio)
+- Free Meta Ads & Digital Products Mentoring Group: [Join on WhatsApp](https://chat.whatsapp.com/LKfzXs7L75j9twX1snY9VH)
 - Free AI Video Masterclass: [samadeyinka.com/ai-video-masterclass](https://samadeyinka.com/ai-video-masterclass)
 - Email: `samknowsfunnels@gmail.com` (Alt: `mailsam@samadeyinka.com`)
 - WhatsApp: `+234 816 164 6027`
